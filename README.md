@@ -1,6 +1,6 @@
 # 📊 YouTube Data Harvesting and Warehousing
 
-A Streamlit-based data engineering application that extracts YouTube channel data using the YouTube Data API, stores it in MongoDB as a data lake, migrates structured data to MySQL, and provides analytical insights through SQL queries.
+A Streamlit-based data engineering application that extracts YouTube channel data using the YouTube Data API, stores it in MongoDB as a data lake, migrates structured data to PostgreSQL, and provides analytical insights through SQL queries.
 
 ---
 
@@ -10,7 +10,7 @@ YouTube generates massive amounts of data related to channels, videos, playlists
 
 This project automates the process of collecting, storing, transforming, and analyzing YouTube data using a complete ETL (Extract, Transform, Load) pipeline.
 
-Users can enter a YouTube Channel ID, fetch channel information using the YouTube Data API, store the data in MongoDB, migrate it to MySQL, and perform analytical queries through an interactive Streamlit dashboard.
+Users can enter a YouTube Channel ID, fetch channel information using the YouTube Data API, store the data in MongoDB, migrate it to PostgreSQL, and perform analytical queries through an interactive Streamlit dashboard.
 
 ---
 
@@ -18,7 +18,7 @@ Users can enter a YouTube Channel ID, fetch channel information using the YouTub
 
 * Extract YouTube channel data using YouTube Data API v3.
 * Store raw data in MongoDB (Data Lake).
-* Transform and migrate data into MySQL (Data Warehouse).
+* Transform and migrate data into PostgreSQL (Data Warehouse).
 * Perform SQL-based analytical queries.
 * Provide an interactive dashboard for data exploration.
 
@@ -39,7 +39,7 @@ Users can enter a YouTube Channel ID, fetch channel information using the YouTub
 * Maintain flexible document structure
 * Support multiple channel collections
 
-### Data Warehouse (MySQL)
+### Data Warehouse (PostgreSQL)
 
 * Store structured data in relational tables
 * Normalize channel, video, and comment data
@@ -70,7 +70,7 @@ YouTube Data API
  Data Transformation
         │
         ▼
- MySQL Database
+ PostgreSQL Database
  (Data Warehouse)
         │
         ▼
@@ -93,13 +93,13 @@ YouTube Data API
 ### Database
 
 * MongoDB Atlas
-* MySQL
+* PostgreSQL
 
 ### Libraries
 
 * google-api-python-client
 * pymongo
-* mysql-connector-python
+* psycopg3
 * pandas
 * streamlit
 
